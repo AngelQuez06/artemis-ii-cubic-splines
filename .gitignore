@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit / Datos generados
+.streamlit/secrets.toml
+*.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
