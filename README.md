@@ -33,17 +33,27 @@ Representing a round-trip lunar trajectory as a standard function $y = f(x)$ is 
 
 ```text
 artemis-ii-cubic-splines/
-├── app_artemis.py        # Streamlit web interface, caching, navigation alerts, and CSV export
-├── splines_math.py       # Pure numerical engine: tridiagonal matrix, Gauss solver, coefficients, derivatives
-├── mision_artemis.py     # Real-scale Artemis II parameterization and physical telemetry calculations
-├── graficos.py           # WebGL 3D viewer (procedural Earth/Moon) and 2D orthogonal projections
-├── Splines.ipynb         # Academic notebook with mathematical theory, exercises, and kinematic plots
 ├── docs/
-│   ├── screenshots/      # UI captures (3D phases, telemetry, CSV export, AM=B inspector)
-│   └── video/            # Full mission walkthrough demo (demo_artemis_ii.mp4)
+│   ├── screenshots/
+│   │   ├── 01_deep_space_3d.png
+│   │   ├── 02_lunar_perilune_3d.png
+│   │   ├── 03_splashdown_complete_3d.png
+│   │   ├── 04_telemetry_metrics.png
+│   │   ├── 05_coordinates_csv.png
+│   │   └── 06_math_engine_inspector.png
+│   └── video/
+│       └── demo_artemis_ii.mp4
+├── notebooks/
+│   └── Splines.ipynb     # Academic notebook with mathematical theory, exercises, and kinematic plots
 ├── tests/
 │   └── test_splines.py   # Unit tests (C0/C1/C2 continuity, analytical derivatives, lunar clearance)
-└── requirements.txt      # Python dependencies
+├── .gitignore            # Git ignore rules
+├── app_artemis.py        # Streamlit web interface, caching, navigation alerts, and CSV export
+├── graficos.py           # WebGL 3D viewer (procedural Earth/Moon) and 2D orthogonal projections
+├── mision_artemis.py     # Real-scale Artemis II parameterization and physical telemetry calculations
+├── README.md             # Project documentation
+├── requirements.txt      # Python dependencies
+└── splines_math.py       # Pure numerical engine: tridiagonal matrix, Gauss solver, coefficients, derivatives
 ```
 
 ---
@@ -79,7 +89,7 @@ streamlit run app_artemis.py
 ```
 
 ### Academic Notebook
-Open `Splines.ipynb` in Jupyter / VS Code and run the cells sequentially using the same Python environment.
+Open `notebooks/Splines.ipynb` in Jupyter / VS Code and run the cells sequentially using the same Python environment.
 
 ### Running Unit Tests
 ```bash
