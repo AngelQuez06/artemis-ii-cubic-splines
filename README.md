@@ -1,4 +1,6 @@
-# Artemis II Mission Simulator — Parameterized Cubic Splines
+# Artemis II Cubic Splines
+
+*Parameterized Cubic Spline Mission Simulator*
 
 An interactive 3D/2D trajectory simulator built in **Python** and **Streamlit** for a free-return trajectory inspired by the **Artemis II** mission. Implemented from scratch using **Parameterized Natural Cubic Splines**, **Gaussian Elimination with Partial Pivoting**, and **exact analytical differentiation**.
 
@@ -27,15 +29,18 @@ Representing a round-trip lunar trajectory as a standard function $y = f(x)$ is 
 
 ---
 
-## Project Structure
+## Repository Structure
 
 ```text
-4.  Splines (Interfaz)/
+artemis-ii-cubic-splines/
 ├── app_artemis.py        # Streamlit web interface, caching, navigation alerts, and CSV export
 ├── splines_math.py       # Pure numerical engine: tridiagonal matrix, Gauss solver, coefficients, derivatives
 ├── mision_artemis.py     # Real-scale Artemis II parameterization and physical telemetry calculations
 ├── graficos.py           # WebGL 3D viewer (procedural Earth/Moon) and 2D orthogonal projections
 ├── Splines.ipynb         # Academic notebook with mathematical theory, exercises, and kinematic plots
+├── docs/
+│   ├── screenshots/      # UI captures (3D phases, telemetry, CSV export, AM=B inspector)
+│   └── video/            # Full mission walkthrough demo (demo_artemis_ii.mp4)
 ├── tests/
 │   └── test_splines.py   # Unit tests (C0/C1/C2 continuity, analytical derivatives, lunar clearance)
 └── requirements.txt      # Python dependencies
@@ -126,4 +131,10 @@ Developed as the final project for the **Computational Methods** course (Faculty
 - **Angel Santiago Quezada Tapia** ([@AngelQuez06](https://github.com/AngelQuez06))
 - **Marlon Sebastian Molina Rodríguez** ([@Setzedich](https://github.com/Setzedich))
 - **Luis Gabriel Buendía Cortés**
+
+---
+
+## Usage & Rights
+
+**All Rights Reserved.** This repository is published for portfolio and reference purposes only. You may inspect it as a guide, but copying, redistributing, or submitting this code as your own work is not permitted without explicit permission.
 
